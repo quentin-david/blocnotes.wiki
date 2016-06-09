@@ -1,9 +1,16 @@
 # Découpage de l'appli en différents bundles réutilisables
 ### AppliBundle
-* propre à l'appli
-* page d'accueil
+* Propre à l'appli
+* Page d'accueil
+
 ### AdminBundle
 * Gestion utilisateurs
 * Gestion des domaines
+
 ### BlocnotesBundle
-* système de topics
+* Système de topics
+
+## Futurs bundles
+* Photos/Galleries
+* Dropbox fichiers
+* Calendriers
